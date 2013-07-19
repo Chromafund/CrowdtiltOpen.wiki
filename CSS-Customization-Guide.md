@@ -22,6 +22,9 @@ It is easiest to edit the CSS in a text editor and paste in the code once you're
 ![Paste your custom CSS in /admin/website under advance settings](https://s3.amazonaws.com/crowdhoster/github_assets/custom-css-pre.png)
 
 ## Contribute button color
+
+![https://s3.amazonaws.com/crowdhoster/github_assets/conrtibute-button-pre.png]()
+
 ## Progress bar color
 ## Campaign title font and color
 ## Background color/ image
