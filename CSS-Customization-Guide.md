@@ -27,7 +27,7 @@ It is easiest to edit the CSS in a text editor and paste in the code once you're
 
 ## Progress bar color
 
-![](https://s3.amazonaws.com/crowdhoster/github_assets/conrtibute-button-pre.png)
+![](https://s3.amazonaws.com/crowdhoster/github_assets/progress-bar-pre.png)
 
 ## Campaign title font and color
 
