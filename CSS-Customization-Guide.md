@@ -1,3 +1,14 @@
-Customize your Crowdhoster site!
+# Customize your Crowdhoster site!
+
+Quick Links-
+* Contribute button color
+* Progress bar color
+* Campaign title font and color
+* Background color/image
+* External link button
+* Hide an element
+
+## Contribute button color
+
 
 Still have questions? Want to show us what you built and get a Crowdtilt tshirt? Email us at [team@crowdhoster.com](mailto:team@crowdhoster.com).
