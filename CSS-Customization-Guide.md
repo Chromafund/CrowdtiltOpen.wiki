@@ -8,6 +8,11 @@
 * [External link button](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#external-link-button)
 * [Hide an element](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#hide-an-element)
 
+**Resources for identifying CSS hooks**-
+* [Google Chrome Developer Tools](https://developers.google.com/chrome-developer-tools/)
+* [Mozilla Firefox Page Inspector](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector)
+* [Apple Safari Developer Resources](http://www.apple.com/safari/features.html#developer)
+
 ## Contribute button color
 ## Progress bar color
 ## Campaign title font and color
