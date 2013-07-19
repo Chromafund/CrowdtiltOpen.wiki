@@ -1,5 +1,3 @@
-# Customize your Crowdhoster site!
-
 Quick Links-
 * Contribute button color
 * Progress bar color
