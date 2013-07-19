@@ -8,8 +8,8 @@
 * [Hide an element](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#hide-an-element)
 
 **Resources for identifying CSS hooks**-
-* [Google Chrome Developer Tools](https://developers.google.com/chrome-developer-tools/)
 ![Chrome Inspect Element gif](https://s3.amazonaws.com/crowdhoster/github_assets/inspect.gif)
+* [Google Chrome Developer Tools](https://developers.google.com/chrome-developer-tools/)
 * [Mozilla Firefox Page Inspector](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector)
 * [Apple Safari Developer Resources](http://www.apple.com/safari/features.html#developer)
 
