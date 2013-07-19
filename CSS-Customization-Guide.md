@@ -17,7 +17,7 @@
 ## Where do I place custom CSS?
 Paste all custom CSS into the text field found at the bottom of the /admin/website edit page.
 
-It's easiest to edit the CSS in a text editor and paste in the code once you're happy with it.
+It is easiest to edit the CSS in a text editor and paste in the code once you're happy with it.
 
 ![Paste your custom CSS in /admin/website under advance settings](https://s3.amazonaws.com/crowdhoster/github_assets/custom-css-pre.png)
 
