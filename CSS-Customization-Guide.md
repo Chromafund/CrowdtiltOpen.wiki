@@ -12,7 +12,7 @@
 * [Mozilla Firefox Page Inspector](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector)
 * [Apple Safari Developer Resources](http://www.apple.com/safari/features.html#developer)
 
-Inspecting elements is simple with Google Chrome
+Inspecting elements is simple with Google Chrome:
 
 Just right click on the element you want to inspect and choose 'inspect element' from the menu.
 
