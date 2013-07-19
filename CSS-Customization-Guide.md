@@ -1,7 +1,7 @@
 ###[Watch the screencast of this guide](http://youtube.com)
 
 **Quick Links**-
-* Contribute button color
+* [Contribute button color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#contribute-button-color)
 * Progress bar color
 * Campaign title font and color
 * Background color/image
