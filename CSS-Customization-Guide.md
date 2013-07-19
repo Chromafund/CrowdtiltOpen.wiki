@@ -25,6 +25,34 @@ It is easiest to edit the CSS in a text editor and paste in the code once you're
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/conrtibute-button-pre.png)
 
+```
+.blue_button {
+display: inline-block;
+color: #fff;
+text-shadow: 0 -1px 1px rgba(0,0,0,0.37);
+-moz-box-shadow: 0 1px 1px rgba(255,255,255,0.92),inset 0 -1px rgba(0,0,0,0.22);
+-webkit-box-shadow: 0 1px 1px rgba(255,255,255,0.92),inset 0 -1px 1px rgba(0,0,0,0.22);
+background-image: #34495e;
+background-image: -moz-linear-gradient(90deg, #34495e 0%, #34495e 100%);
+background-image: -o-linear-gradient(90deg, #34495e 0%, #34495e 100%);
+background-image: -webkit-linear-gradient(90deg, #34495e 0%, #34495e 100%);
+background-image: linear-gradient(90deg, #34495e 0%, #34495e 100%);
+}
+
+.blue_button:hover {
+color: white;
+-moz-box-shadow: 0 1px 1px rgba(255, 255, 255, 0.92), inset 0 -1px 1px rgba(0, 0, 0, 0.22);
+-webkit-box-shadow: 0 1px 1px rgba(255, 255, 255, 0.92), inset 0 -1px 1px rgba(0, 0, 0, 0.22);
+box-shadow: 0 1px 1px rgba(255, 255, 255, 0.92), inset 0 -1px 1px rgba(0, 0, 0, 0.22);
+background-image: #34495e;
+background-image: -moz-linear-gradient(90deg, #34495e 0%, #34495e 100%);
+background-image: -o-linear-gradient(90deg, #34495e 0%, #34495e 100%);
+background-image: -webkit-linear-gradient(90deg, #34495e 0%, #34495e 100%);
+background-image: linear-gradient(90deg, #34495e 0%, #34495e 100%);
+text-decoration: none;
+}
+```
+
 ## Progress bar color
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/progress-bar-pre.png)
