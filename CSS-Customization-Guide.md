@@ -8,10 +8,11 @@
 * [Hide an element](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#hide-an-element)
 
 **Resources for identifying CSS hooks**-
-![Chrome Inspect Element gif](https://s3.amazonaws.com/crowdhoster/github_assets/inspect.gif)
 * [Google Chrome Developer Tools](https://developers.google.com/chrome-developer-tools/)
 * [Mozilla Firefox Page Inspector](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector)
 * [Apple Safari Developer Resources](http://www.apple.com/safari/features.html#developer)
+
+![Chrome Inspect Element gif](https://s3.amazonaws.com/crowdhoster/github_assets/inspect.gif)
 
 ## Where do I place custom CSS?
 Paste all custom CSS into the text field found at the bottom of the /admin/website edit page.
