@@ -26,10 +26,24 @@ It is easiest to edit the CSS in a text editor and paste in the code once you're
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/conrtibute-button-pre.png)
 
 ## Progress bar color
+
+![](https://s3.amazonaws.com/crowdhoster/github_assets/conrtibute-button-pre.png)
+
 ## Campaign title font and color
+
+![](https://s3.amazonaws.com/crowdhoster/github_assets/titles-pre.png)
+
 ## Background color/ image
+
+![](https://s3.amazonaws.com/crowdhoster/github_assets/background-color-pre.png)
+
 ## External link button
+
+![](https://s3.amazonaws.com/crowdhoster/github_assets/link-to-something-pre.png)
+
 ## Hide an element
+
+![](https://s3.amazonaws.com/crowdhoster/github_assets/hide-element-pre.png)
 
 
 Still have questions? Want to show us what you built and get a Crowdtilt tshirt? Email us at [team@crowdhoster.com](mailto:team@crowdhoster.com).
