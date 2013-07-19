@@ -4,9 +4,9 @@
 * [Contribute button color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#contribute-button-color)
 * [Progress bar color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#progress-bar-color)
 * [Campaign title font and color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#campaign-title-font-and-color)
-* [Background color/ image](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#background-colorimage)
-* External link button
-* Hide an element
+* [Background color/ image](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#background-color-image)
+* [External link button](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#external-link-button)
+* [Hide an element](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#hide-an-element)
 
 ## Contribute button color
 ## Progress bar color
