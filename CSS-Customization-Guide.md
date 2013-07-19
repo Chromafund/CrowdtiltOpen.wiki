@@ -17,6 +17,8 @@ Just right click on the element you want to inspect and choose 'inspect element'
 
 ![Chrome Inspect Element gif](https://s3.amazonaws.com/crowdhoster/github_assets/inspect.gif)
 
+***
+
 ## Where do I place custom CSS?
 Paste all custom CSS into the text field found at the bottom of the /admin/website edit page.
 
