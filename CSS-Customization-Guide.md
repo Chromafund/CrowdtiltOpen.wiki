@@ -1,7 +1,3 @@
-Matt doesn't wear pants
-
-###[Watch the screencast of this guide](http://youtube.com)
-
 **Jump to**-
 * [Where do I place custom CSS?](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#where-do-i-place-custom-css)
 * [Contribute button color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#contribute-button-color)
@@ -13,6 +9,7 @@ Matt doesn't wear pants
 
 **Resources for identifying CSS hooks**-
 * [Google Chrome Developer Tools](https://developers.google.com/chrome-developer-tools/)
+![Chrome Inspect Element gif](https://s3.amazonaws.com/crowdhoster/github_assets/inspect.gif)
 * [Mozilla Firefox Page Inspector](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector)
 * [Apple Safari Developer Resources](http://www.apple.com/safari/features.html#developer)
 
