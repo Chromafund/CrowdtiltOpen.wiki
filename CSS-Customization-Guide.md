@@ -1,7 +1,7 @@
 ###[Watch the screencast of this guide](http://youtube.com)
 
 **Jump to**-
-* [Where do I place custom CSS?]()
+* [Where do I place custom CSS?](https://s3.amazonaws.com/crowdhoster/github_assets/custom-css-pre.png)
 * [Contribute button color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#contribute-button-color)
 * [Progress bar color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#progress-bar-color)
 * [Campaign title font and color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#campaign-title-font-and-color)
