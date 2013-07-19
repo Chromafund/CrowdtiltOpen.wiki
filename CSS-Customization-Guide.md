@@ -25,6 +25,8 @@ It is easiest to edit the CSS in a text editor and paste in the code once you're
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/conrtibute-button-pre.png)
 
+Replace every instance of #34495e in this code snippet with the hex color value of your choice to change the button color.
+
 ```
 .blue_button {
 display: inline-block;
