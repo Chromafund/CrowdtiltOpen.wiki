@@ -9,6 +9,11 @@
 * Hide an element
 
 ## Contribute button color
+## Progress bar color
+## Campaign title font and color
+## Background color/image
+## External link button
+## Hide an element
 
 
 Still have questions? Want to show us what you built and get a Crowdtilt tshirt? Email us at [team@crowdhoster.com](mailto:team@crowdhoster.com).
