@@ -1,3 +1,5 @@
+###[Watch the screencast of this guide](http://youtube.com)
+
 **Quick Links**-
 * Contribute button color
 * Progress bar color
