@@ -1,6 +1,7 @@
 ###[Watch the screencast of this guide](http://youtube.com)
 
 **Jump to**-
+* [Where do I place custom CSS?]()
 * [Contribute button color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#contribute-button-color)
 * [Progress bar color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#progress-bar-color)
 * [Campaign title font and color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#campaign-title-font-and-color)
@@ -12,6 +13,10 @@
 * [Google Chrome Developer Tools](https://developers.google.com/chrome-developer-tools/)
 * [Mozilla Firefox Page Inspector](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector)
 * [Apple Safari Developer Resources](http://www.apple.com/safari/features.html#developer)
+
+## Where do I place custom CSS?
+![Paste your custom CSS in /admin/website under advance settings](https://s3.amazonaws.com/crowdhoster/github_assets/custom-css-pre.png)
+
 
 ## Contribute button color
 ## Progress bar color
