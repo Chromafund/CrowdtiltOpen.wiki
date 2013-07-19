@@ -13,6 +13,7 @@
 * [Apple Safari Developer Resources](http://www.apple.com/safari/features.html#developer)
 
 Inspecting elements is simple with Google Chrome -- just right click on the element you want to inspect and choose 'inspect element' from the menu.
+
 ![Chrome Inspect Element gif](https://s3.amazonaws.com/crowdhoster/github_assets/inspect.gif)
 
 ## Where do I place custom CSS?
