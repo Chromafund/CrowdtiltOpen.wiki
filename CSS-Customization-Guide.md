@@ -17,6 +17,11 @@ Just right click on the element you want to inspect and choose 'inspect element'
 
 ![Chrome Inspect Element gif](https://s3.amazonaws.com/crowdhoster/github_assets/inspect.gif)
 
+**Resources for hex color values**-
+* [FlatUIColors.com](http://flatuicolors.com/)
+* [BrandColors.com](http://brandcolors.net/)
+* [Adobe Kuler (iPhone)](https://itunes.apple.com/us/app/adobe-kuler/id632313714?mt=8)
+
 ***
 
 ## Where do I place custom CSS?
