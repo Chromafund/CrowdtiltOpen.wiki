@@ -96,6 +96,23 @@ display: inline-block;
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/titles-pre.png)
 
+Change font and size. Find font options in this [MIT document](http://web.mit.edu/jmorzins/www/fonts.html).
+```
+h1 {
+font-family: Helvetica;
+font-size: 42px;
+font-weight: bold;
+letter-spacing: -.05em;
+}
+```
+Change font color by replacing #323232 with the hex color value of your choice.
+```
+h1 a {
+color: #323232;
+text-decoration: none;
+}
+```
+
 ## Background color/ image
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/background-color-pre.png)
