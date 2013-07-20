@@ -127,7 +127,7 @@ background: #f6f6f6;
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/hide-element-pre.png)
 
-Hide an element by replacing '' in the following code with the selector of the element that you want to hide.
+Hide an element by adding `display: none;` under the selector of the element that you want to hide.
 
 ```
 #campaign #funding_area #backing #backers {
