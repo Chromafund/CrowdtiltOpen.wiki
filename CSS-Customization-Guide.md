@@ -34,7 +34,7 @@ It is easiest to edit the CSS in a text editor and paste in the code once you're
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/conrtibute-button-pre.png)
 
-Replace every instance of #34495e in this code snippet with the hex color value of your choice to change the button color.
+Replace every instance of `#34495e` in this code snippet with the hex color value of your choice to change the button color.
 
 ```
 .blue_button {
@@ -68,7 +68,7 @@ text-decoration: none;
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/progress-bar-pre.png)
 
-Replace every instance of #1392dc in this code snippet with the hex color value of your choice to change the button color. This color should match the color selected for both Call To Action (aka "Contribute") buttons.
+Replace every instance of `#1392dc` in this code snippet with the hex color value of your choice to change the button color. This color should match the color selected for both Call To Action (aka "Contribute") buttons.
 
 ```
 #campaign #funding_area #progress_bg #progress {
@@ -97,16 +97,16 @@ display: inline-block;
 
 Change font and size. Find font options in this [MIT document](http://web.mit.edu/jmorzins/www/fonts.html).
 ```
-h1 {
+#campaign #funding_area .campaign_title {
 font-family: Helvetica;
 font-size: 42px;
 font-weight: bold;
 letter-spacing: -.05em;
 }
 ```
-Change font color by replacing #323232 with the hex color value of your choice.
+Change font color by replacing `#323232` with the hex color value of your choice.
 ```
-h1 a {
+#campaign #funding_area .campaign_title a {
 color: #323232;
 text-decoration: none;
 }
@@ -116,7 +116,7 @@ text-decoration: none;
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/background-color-pre.png)
 
-Change page background color by replacing #f6f6f6 with the hex color value of your choice.
+Change page background color by replacing `#f6f6f6` with the hex color value of your choice.
 ```
 #campaign #funding_area {
 background: #f6f6f6;
