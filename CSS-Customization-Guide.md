@@ -3,8 +3,7 @@
 * [Contribute button color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#contribute-button-color)
 * [Progress bar color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#progress-bar-color)
 * [Campaign title font and color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#campaign-title-font-and-color)
-* [Background color/ image](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#background-color-image)
-* [External link button](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#external-link-button)
+* [Background color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#background-color)
 * [Hide an element](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#hide-an-element)
 
 **Resources for identifying CSS hooks**-
@@ -113,17 +112,28 @@ text-decoration: none;
 }
 ```
 
-## Background color/ image
+## Background color
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/background-color-pre.png)
 
-## External link button
-
-![](https://s3.amazonaws.com/crowdhoster/github_assets/link-to-something-pre.png)
+Change page background color by replacing #f6f6f6 with the hex color value of your choice.
+```
+#campaign #funding_area {
+background: #f6f6f6;
+}
+```
 
 ## Hide an element
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/hide-element-pre.png)
+
+Hide an element by replacing '' in the following code with the selector of the element that you want to hide.
+
+```
+#campaign #funding_area #backing #backers {
+display: none;
+}
+```
 
 
 Still have questions? Want to show us what you built and get a Crowdtilt tshirt? Email us at [team@crowdhoster.com](mailto:team@crowdhoster.com).
