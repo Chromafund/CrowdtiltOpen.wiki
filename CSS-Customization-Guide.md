@@ -64,6 +64,29 @@ text-decoration: none;
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/progress-bar-pre.png)
 
+Replace every instance of #1392dc in this code snippet with the hex color value of your choice to change the button color. This color should match the color selected for both Call To Action (aka "Contribute") buttons.
+
+```
+#campaign #funding_area #progress_bg #progress {
+height: 40px;
+-moz-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.59);
+-webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.59);
+box-shadow: 0 1px 1px rgba(0, 0, 0, 0.59);
+background-image: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJod…IgeT0iMCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgZmlsbD0idXJsKCNoYXQwKSIgLz4KPC9zdmc+);
+background-image: -moz-linear-gradient(90deg, #1392dc 0%, #069df4 100%);
+background-image: -o-linear-gradient(90deg, #1392dc 0%, #069df4 100%);
+background-image: -webkit-linear-gradient(90deg, #1392dc 0%, #069df4 100%);
+background-image: linear-gradient(90deg, #1392dc 0%, #069df4 100%);
+-webkit-border-radius: 30px;
+-moz-border-radius: 30px;
+border-radius: 30px;
+min-width: 2%;
+width: 100%;
+max-width: 100%;
+display: inline-block;
+}
+```
+
 ## Campaign title font and color
 
 ![](https://s3.amazonaws.com/crowdhoster/github_assets/titles-pre.png)
