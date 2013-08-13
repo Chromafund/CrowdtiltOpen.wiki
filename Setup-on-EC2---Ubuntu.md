@@ -36,7 +36,7 @@ sudo /etc/init.d/postgresql restart
 sudo -u postgres createuser --superuser $USER
 
 # repo
-git clone https://github.com/msaint/crowdhoster-adblock.git
+git clone https://github.com/Crowdtilt/Crowdhoster.git
 cd Crowdhoster
 cp .env.example .env
 # now add your credentials to .env
