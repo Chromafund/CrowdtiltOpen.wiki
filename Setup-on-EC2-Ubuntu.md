@@ -1,4 +1,4 @@
-These instructions cover setting up crowdhoster on EC2 (ami-d0f89fb9) running ubuntu 12.04  
+These instructions (written by [Charles Cary](https://github.com/cioc)) cover setting up crowdhoster on EC2 (ami-d0f89fb9) running ubuntu 12.04  
 
 ```bash
 # update and install git
