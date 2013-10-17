@@ -4,7 +4,7 @@
 To run Crowdhoster you'll need the following prerequisites installed:
 
 * [Homebrew](http://mxcl.github.io/homebrew/) (for downloading software packages)
- 
+
 ```
 $ ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
 ```
@@ -19,31 +19,35 @@ $ brew install git
 $ \curl -L https://get.rvm.io | bash -s stable --rails --ruby=1.9.3
 $ rvm use 1.9.3 --default
 ```
-* Install [Postgres](https://devcenter.heroku.com/articles/heroku-postgresql#local-setup) (database)
+* [Postgres](https://devcenter.heroku.com/articles/heroku-postgresql#local-setup) (database)
 
-* Install [ImageMagick](http://www.imagemagick.org/script/index.php) (image processing software)
+* [ImageMagick](http://www.imagemagick.org/script/index.php) (image processing software)
 
 ```
 $ brew install imagemagick
 ```
 
 ### Service Providers
-To run Crowdhoster you'll also need to complete the following:
+To run Crowdhoster you'll also need to sign up for the following:
 
-* Sign up for a [Balanced](https://www.balancedpayments.com/) account (test marketplace and live marketplace)    
-* Sign up for the [Crowdtilt API](https://www.crowdtilt.com/learn/developers) - Email [support.api@crowdtilt.com](mailto:support.api@crowdtilt.com?subject=API Key Request for Crowdhoster&body=Hi! I'd like to deploy a Crowdhoster app. The Github readme sent me here to ask for an API key. Thanks!) to get your API keys    
-* Sign up for [AWS](http://aws.amazon.com/s3/) (free) and set up a bucket for your assets    
-* Sign up for [Mailgun](http://www.mailgun.com/) (free)    
+* a [Balanced](https://www.balancedpayments.com/) account (test marketplace and live marketplace)
+* the [Crowdtilt API](https://www.crowdtilt.com/learn/developers) - Email [support.api@crowdtilt.com](mailto:support.api@crowdtilt.com?subject=API Key Request for Crowdhoster&body=Hi! I'd like to deploy a Crowdhoster app. The Github readme sent me here to ask for an API key. Thanks!) to get your API keys
+* [AWS](http://aws.amazon.com/s3/) (free) and set up a bucket for your assets. The bucket should be in the US Standard (us-east-1) zone.
+* [Mailgun](http://www.mailgun.com/) (free)
 
 ### Local Setup
 
-Clone the Crowdhoster repo into a new directory    
+Get  started by:
 
-```
-$ git clone https://github.com/Crowdtilt/Crowdhoster {DIRECTORY}
-```
+* Downloading a .zip of the [latest release](https://github.com/Crowdtilt/Crowdhoster/releases) to your local machine
 
-Switch to the newly created project directory
+  or
+ 
+* Creating a fork of Crowdhoster and cloning it to your local machine.
+
+
+
+After you've got the repo on your local machine, switch to the newly created project directory
 
 ```
 $ cd {DIRECTORY}
@@ -57,14 +61,20 @@ $ cp .env.example .env
 ```
 
 
-Then open up the .env file and fill in the variables with your app_name and credentials. Leave "ENABLE_ASSET_SYNC" set to 'true' if you plan to use AWS to host your assets (recommended):
+Then open up the .env file and fill in the variables with your app_name and credentials. Leave ```ENABLE_ASSET_SYNC``` set to 'true' if you plan to use AWS to host your assets (recommended). The bucket for asset syncing should be in the US Standard (us-east-1) zone.
+
+The ```SECRET_TOKEN``` variable should be at least 30 characters and all random, no regular words or you'll be exposed to dictionary attacks.  You can generate a new one by running this command from the root of your project directory:
+
+```
+$ rake secret
+```
+
+Important: Your ```APP_NAME``` must not have a space in it. Underscores and hypens are accepted.
 
 ```
 APP_NAME=myawesomeapp
 CROWDTILT_SANDBOX_KEY=crowdtiltsandboxkey
 CROWDTILT_SANDBOX_SECRET=crowdtiltsandboxsecret
-CROWDTILT_PRODUCTION_KEY=crowdtiltproductionkey
-CROWDTILT_PRODUCTION_SECRET=crowdtiltproductionsecret
 ENABLE_ASSET_SYNC=true
 AWS_BUCKET=awsbucket
 AWS_ACCESS_KEY_ID=awsaccesskey
@@ -72,16 +82,17 @@ AWS_SECRET_ACCESS_KEY=awssecretaccesskey
 MAILGUN_DOMAIN=myawesomeapp.mailgun.org
 MAILGUN_PASSWORD=mailgunpassword
 MAILGUN_USERNAME=postmaster@myawesomeapp.mailgun.org
+SECRET_TOKEN=secrettoken
 ```
 
 Install the gems
- 
+
 ```
 $ bundle install
 ```
 
 Create and migrate the DB
- 
+
 ```
 $ foreman run rake db:create
 $ foreman run rake db:migrate
@@ -101,8 +112,8 @@ $ foreman run rails c
 
 ### Deploying to Heroku
 
-1. [Sign up for a Heroku Account](https://www.heroku.com/)    
-2. [Install the Heroku Toolbelt](https://toolbelt.heroku.com/)    
+1. [Sign up for a Heroku Account](https://www.heroku.com/)
+2. [Install the Heroku Toolbelt](https://toolbelt.heroku.com/)
 
 Create a new Heroku app
 
@@ -125,7 +136,7 @@ $ heroku plugins:install git://github.com/ddollar/heroku-config.git
 Push the configuration to Heroku
 
 ```
-$ heroku config:push 
+$ heroku config:push
 ```
 
 Deploy the code to Heroku
