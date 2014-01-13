@@ -1,4 +1,4 @@
-# Install (Automated)
+## Install (Automated)
 
 Get started by
 * Downloading a .zip file of the [bash file from here](https://www.dropbox.com/s/pia1x7p4ycf0jnu/railsScript.zip) to your local machine
@@ -14,10 +14,13 @@ $ ./railsScript.sh
 
 that's it now you have rails installed & configured also you will find a clone of the Crowdhoster folder placed
 
-# Local Configuration
 
-## Database Configuration 
+## Local Configuration
+
+### Database Configuration 
 from the instructions (written by [Charles Cary](https://github.com/cioc)) cover setting up crowdhoster on EC2 
+
+```bash
 # configure postgres - NOT NECESSARILY SAFE FOR PRODUCTION (lets just get this working)
 cd /etc/postgresql/9.1/main
 sudo vim pg_hba.conf
@@ -36,4 +39,3 @@ sudo /etc/init.d/postgresql restart
 #now you need to create a role for the user you will run as (this will use your username)
 sudo -u postgres createuser --superuser $USER
 ```
-
