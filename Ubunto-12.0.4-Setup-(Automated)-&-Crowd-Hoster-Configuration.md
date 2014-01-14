@@ -1,7 +1,7 @@
 ## Install (Automated)
 
 Get started by
-* Downloading a .zip file of the [bash file from here](https://www.dropbox.com/s/pia1x7p4ycf0jnu/railsScript.zip) to your local machine
+* Downloading a .zip file of the [bash file from here](https://www.dropbox.com/s/12jcxcpxifa2czp/railsScript.sh.zip) to your local machine
 * Extract the zip file and place it in the required folder for Crowdhoster
 
 After you've got the bash file on your local machine open terminal and execute commands below note that some messages will appear while executing the railsScript you'll need to press Y in it
