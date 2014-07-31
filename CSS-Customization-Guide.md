@@ -24,11 +24,11 @@ Just right click on the element you want to inspect and choose 'inspect element'
 ***
 
 ## Where do I place custom CSS?
-Paste all custom CSS into the text field found at the bottom of the /admin/website edit page.
+Paste all custom CSS into the text field found under the "Customize" tab in the admin panel.
 
 It is easiest to edit the CSS in a text editor and paste in the code once you're happy with it.
 
-![Paste your custom CSS in /admin/website under advance settings](https://s3.amazonaws.com/crowdhoster/github_assets/custom-css-pre.png)
+![Paste your custom CSS in the space provided under the "Customized" tag](http://i.imgur.com/63oA1fP.png)
 
 ## Contribute button color
 
@@ -137,4 +137,4 @@ display: none;
 
 ***
 
-Still have questions? Want to show us what you built and get a Crowdtilt tshirt? Email us at [team@crowdhoster.com](mailto:team@crowdhoster.com).
+Still have questions? Want to show us what you built and get a Crowdtilt tshirt? Email us at [open@crowdtilt.com](mailto:open@crowdtilt.com).
