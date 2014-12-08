@@ -135,6 +135,31 @@ display: none;
 }
 ```
 
+## Adding a Custom Header/Banner
+
+![](https://s3.amazonaws.com/crowdhoster/github_assets/custom_header_screenshot.png)
+
+Add a custom header by replacing the value of `background-image` and `height` in the snippet below.
+
+* Replace `'https://s3.amazonaws.com/crowdhoster/github_assets/header_example.png'` with a URL to the image of your choice. Your image should be served over a secure connection (https).
+
+* Replace `277px;` with the height of your image.
+
+```
+#header {
+    width: 100%;
+    padding: 0px;
+    position: relative;
+    background-image: url('https://s3.amazonaws.com/crowdhoster/github_assets/header_example.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 277px; /* height of the linked background image */
+}
+
+#header .container h1 {
+    display: none;
+}
+```
 ***
 
 Still have questions? Want to show us what you built and get a Crowdtilt tshirt? Email us at [open@crowdtilt.com](mailto:open@crowdtilt.com).
