@@ -5,6 +5,7 @@
 * [Campaign title font and color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#campaign-title-font-and-color)
 * [Background color](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#background-color)
 * [Hide an element](https://github.com/Crowdtilt/Crowdhoster/wiki/CSS-Customization-Guide#hide-an-element)
+* [Adding a custom header/banner](https://github.com/Crowdtilt/CrowdtiltOpen/wiki/CSS-Customization-Guide#adding-a-custom-headerbanner)
 
 **Resources for identifying CSS hooks**-
 * [Google Chrome Developer Tools](https://developers.google.com/chrome-developer-tools/)
