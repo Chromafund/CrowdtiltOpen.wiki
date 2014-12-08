@@ -163,4 +163,4 @@ Add a custom header by replacing the value of `background-image` and `height` in
 ```
 ***
 
-Still have questions? Want to show us what you built and get a Crowdtilt tshirt? Email us at [open@crowdtilt.com](mailto:open@crowdtilt.com).
+Still have questions? Want to show us what you built and get a Tilt tshirt? Email us at [questions@crowdtilt.com](mailto:questions@crowdtilt.com).
