@@ -7,15 +7,14 @@ Stripe is a build-a-bear solution. There offer a lot of template functionality a
 
 In the end, I think both could work. However, I'm afraid that there are legal consequences to both. I need to understand the laws that have changed recently and their implications. Our choice between the 2 should be decided by which is a better legal fit. To this end, I'd like to know exactly which laws changed. (or Marcus should decide)
 
-| Stripe                                                                                                               | Both                 | Balanced                                                                                        |
-|----------------------------------------------------------------------------------------------------------------------|---------------------:|:-----------------------------------------------------------------------------------------------:|
-|                                                                                                |             Customer |                                     has associated "roles"                                      |
-|                                                                                                                      |                      | Card Holds (reserves a dollar amount on a credit card to be captured (debited) at a later date) |
-| Plans, Subscriptions, Discounts, Coupons                                                                             |                      |                                             Orders                                              |
-| Invoice (statements of what a customer owes for a particular billing period, including subscriptions, invoice items) |        similar to... |                  Debit (transaction consisting of obtaining (charging) money)                   |
-|                                                                                                                      |             Disputes |                                                                                                 |
-|                                                                                                                      | Events and Callbacks |                                                                                                 |
-| File uploads                                                                                                         |                      |                                                                                                 |
+| Stripe                                             | Both                 | Balanced                                                                                        |
+|----------------------------------------------------|---------------------:|:-----------------------------------------------------------------------------------------------:|
+|                                                    |             Customer |                                     has associated "roles"                                      |
+|                                                    |                      | Card Holds (reserves a dollar amount on a credit card to be captured (debited) at a later date) |
+| Plans, Subscriptions, Discounts, Coupons, Invoices |                      |                                             Orders                                              |
+|                                                    |             Disputes |                                                                                                 |
+|                                                    | Events and Callbacks |                                                                                                 |
+| File uploads                                       |                      |                                                                                                 |
 
 Stripe abstracts the differences between credit, debit, and prepaid. Balances maintains seperate classes and methods for each.
 
@@ -48,12 +47,13 @@ https://support.stripe.com/questions/stripe-connect-vs-sending-transfers-via-api
 
 Balanced escrow
 ---------------
-- https://docs.balancedpayments.com/1.1/guides/escrow/
+
+-	https://docs.balancedpayments.com/1.1/guides/escrow/
 
 > Funds must be paid to merchants within 30 days of the charge.
 
-
 More reading
----------
-- http://en.wikipedia.org/wiki/Automated_Clearing_House
-- http://en.wikipedia.org/wiki/Escrow
+------------
+
+-	http://en.wikipedia.org/wiki/Automated_Clearing_House
+-	http://en.wikipedia.org/wiki/Escrow
