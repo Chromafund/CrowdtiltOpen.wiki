@@ -52,11 +52,13 @@ Balanced escrow
 
 Balanced Limits
 ----------------
-- https://docs.balancedpayments.com/1.1/overview/#transaction-limits
-> Card debits - 5,000 per transaction
-> Card credits - ,500 per transaction
-> Bank account (ACH) debits - 5,000 per transaction, see requirements section below
-> Bank account (ACH) credits - 5,000 per transaction
+
+https://docs.balancedpayments.com/1.1/overview/#transaction-limits
+
+- Card debits - 5,000 per transaction
+- Card credits - ,500 per transaction
+- Bank account (ACH) debits - 5,000 per transaction, see requirements section below
+- Bank account (ACH) credits - 5,000 per transaction
 
 More reading
 ------------
