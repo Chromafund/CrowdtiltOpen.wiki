@@ -7,6 +7,8 @@ Stripe is a build-a-bear solution. There offer a lot of template functionality a
 
 In the end, I think both could work. However, I'm afraid that there are legal consequences to both. I need to understand the laws that have changed recently and their implications. Our choice between the 2 should be decided by which is a better legal fit. To this end, I'd like to know exactly which laws changed. (or Marcus should decide)
 
+Also, Balanced imposes limits which may not be big enough for our purposes. 
+
 | Stripe                                             | Both                 | Balanced                                                                                        |
 |----------------------------------------------------|---------------------:|:-----------------------------------------------------------------------------------------------:|
 |                                                    |             Customer |                                     has associated "roles"                                      |
