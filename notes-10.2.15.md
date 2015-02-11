@@ -69,6 +69,15 @@ Card credits - $2,500 per transaction
 Bank account (ACH) debits - $15,000 per transaction, see requirements section below
 Bank account (ACH) credits - $15,000 per transaction
 ```
+
+ACH
+---
+http://mitchellwfox.com/2012/10/26/ach-payments-for-web-developers/
+>
+There are two kinds of ACH transactions – a “push”, where a user instructs their bank to send money to another bank (that of your business), and a “pull”, where a user authorizes one bank (i.e. that of your business, through your web application) to request money from another bank.
+
+Both Stripe and Balances allow ACH payouts. However, Stripe does NOT allow "inbound" ACH payments
+
 More reading
 ------------
 
