@@ -20,8 +20,6 @@ Stripe abstracts the differences between credit, debit, and prepaid. Balances ma
 
 Stripe provides Plans, subscriptions, discounts and coupons. Balanced requires you to implement such.
 
-Stripe is (perhaps overly?) complicated. Balance is more "standard"
-
 Balances seems to have better support for bank accounts
 
 stripe has file uploads, useful for storing drivers license
@@ -51,6 +49,14 @@ Balanced escrow
 -	https://docs.balancedpayments.com/1.1/guides/escrow/
 
 > Funds must be paid to merchants within 30 days of the charge.
+
+Balanced Limits
+----------------
+- https://docs.balancedpayments.com/1.1/overview/#transaction-limits
+> Card debits - 5,000 per transaction
+> Card credits - ,500 per transaction
+> Bank account (ACH) debits - 5,000 per transaction, see requirements section below
+> Bank account (ACH) credits - 5,000 per transaction
 
 More reading
 ------------
