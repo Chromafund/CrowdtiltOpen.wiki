@@ -45,3 +45,9 @@ https://support.stripe.com/questions/stripe-connect-vs-sending-transfers-via-api
 
 -	Marketplace is for selling. It helps a seller setup a virtual store. ex: salesman
 -	Connect is for paying. It guides a buyer through the process of inputting payment info. ex: cashier
+
+Balanced escrow
+---------------
+- https://docs.balancedpayments.com/1.1/guides/escrow/
+
+> Funds must be paid to merchants within 30 days of the charge.
