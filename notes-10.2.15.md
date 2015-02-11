@@ -50,6 +50,14 @@ Balanced escrow
 
 > Funds must be paid to merchants within 30 days of the charge.
 
+Stripe limits
+--------------
+
+https://support.stripe.com/questions/what-is-the-maximum-amount-i-can-charge-with-stripe
+```
+There is a technical limitation of 999,999.99, regardless of the currency, though we don't impose any other limitations atop that. There are no weekly or monthly limits to the amount you can charge through Stripe.
+```
+
 Balanced Limits
 ----------------
 
