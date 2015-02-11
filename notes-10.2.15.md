@@ -51,3 +51,9 @@ Balanced escrow
 - https://docs.balancedpayments.com/1.1/guides/escrow/
 
 > Funds must be paid to merchants within 30 days of the charge.
+
+
+More reading
+---------
+- http://en.wikipedia.org/wiki/Automated_Clearing_House
+- http://en.wikipedia.org/wiki/Escrow
