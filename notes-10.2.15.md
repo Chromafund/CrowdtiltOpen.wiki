@@ -36,7 +36,7 @@ http://blog.localon.com/2013/11/21/why-we-switched-from-stripe-to-balanced/
 
 -	Balanced allows us to specify what appears on a customer’s credit card statement
 -	Balanced’s ability to charge bank accounts directly is also an invaluable feature.
--	Stripe has vague/poor/no support for ACH
+-	Stripe has vague/poor support for ACH
 
 Stripe Marketplace vs Stripe Connect
 ====================================
